@@ -30,7 +30,7 @@
   {
    "icon": "🎵",
    "label": "歌单歌曲数",
-   "value": 540,
+   "value": 537,
    "unit": "首"
   },
   {
@@ -53,16 +53,16 @@
   }
  ],
  "month_now": {
+  "label": "12 月",
+  "count": 0,
+  "dur": "—",
+  "avg": "—"
+ },
+ "month_prev": {
   "label": "11 月",
   "count": 1,
   "dur": "49分33秒",
   "avg": "49分33秒"
- },
- "month_prev": {
-  "label": "10 月",
-  "count": 5,
-  "dur": "8小时27分",
-  "avg": "1小时41分"
  },
  "recommend": [
   {
@@ -126,14 +126,14 @@
    "time": "19:57:09",
    "dur": "49分33秒",
    "title": "恢复训练！唱一会",
-   "url": ""
+   "url": "https://www.acfun.cn/v/ac49034518"
   },
   {
    "date": "2026-10-20",
    "time": "18:11:13",
    "dur": "1小时14分",
    "title": "恢复训练！唱一会",
-   "url": ""
+   "url": "https://www.acfun.cn/v/ac49039881"
   },
   {
    "date": "2026-10-16",
@@ -145,7 +145,7 @@
  ],
  "first_date": "2025-07-03",
  "last_date": "2026-11-05",
- "updated": "2026-11-14 23:10",
+ "updated": "2026-12-06 01:53",
  "media": {
   "avatar": "assets/avatar.png",
   "bg": "assets/bg.png",
