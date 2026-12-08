@@ -4,25 +4,25 @@
   {
    "icon": "▶️",
    "label": "开播次数",
-   "value": 34,
+   "value": 35,
    "unit": "次"
   },
   {
    "icon": "⏱️",
    "label": "累计时长",
-   "value": "55小时9分",
+   "value": "55小时38分",
    "unit": ""
   },
   {
    "icon": "⏳",
    "label": "平均时长",
-   "value": "1小时37分",
+   "value": "1小时35分",
    "unit": ""
   },
   {
    "icon": "📅",
    "label": "距上次开播",
-   "since": "2026-11-05",
+   "since": "2026-12-08",
    "unit": "天"
   }
  ],
@@ -30,13 +30,13 @@
   {
    "icon": "🎵",
    "label": "歌单歌曲数",
-   "value": 537,
+   "value": 538,
    "unit": "首"
   },
   {
    "icon": "👥",
    "label": "粉丝数",
-   "value": "3134",
+   "value": "3136",
    "unit": ""
   },
   {
@@ -48,15 +48,15 @@
   {
    "icon": "🔁",
    "label": "平均开播间隔",
-   "value": "8.9",
+   "value": "12.1",
    "unit": "天"
   }
  ],
  "month_now": {
   "label": "12 月",
-  "count": 0,
-  "dur": "—",
-  "avg": "—"
+  "count": 1,
+  "dur": "29分26秒",
+  "avg": "29分26秒"
  },
  "month_prev": {
   "label": "11 月",
@@ -77,8 +77,8 @@
   {
    "name": "最难得",
    "norm": "最难得",
-   "count": 8,
-   "cnt_text": "累计 8 次",
+   "count": 9,
+   "cnt_text": "累计 9 次",
    "cover": "",
    "letter": "Z",
    "href": "songlist.html#s-%E6%9C%80%E9%9A%BE%E5%BE%97"
@@ -102,13 +102,13 @@
    "href": "songlist.html#s-%E5%BE%AA%E8%BF%B9"
   },
   {
-   "name": "关山酒",
-   "norm": "关山酒",
+   "name": "何必诗债换酒钱",
+   "norm": "何必诗债换酒钱",
    "count": 3,
    "cnt_text": "近10场 3 次",
    "cover": "",
-   "letter": "G",
-   "href": "songlist.html#s-%E5%85%B3%E5%B1%B1%E9%85%92"
+   "letter": "H",
+   "href": "songlist.html#s-%E4%BD%95%E5%BF%85%E8%AF%97%E5%80%BA%E6%8D%A2%E9%85%92%E9%92%B1"
   },
   {
    "name": "千里邀月",
@@ -122,6 +122,13 @@
  ],
  "recent": [
   {
+   "date": "2026-12-08",
+   "time": "17:01:27",
+   "dur": "29分26秒",
+   "title": "恢复训练！唱一会",
+   "url": "https://www.acfun.cn/v/ac49062238"
+  },
+  {
    "date": "2026-11-05",
    "time": "19:57:09",
    "dur": "49分33秒",
@@ -134,18 +141,11 @@
    "dur": "1小时14分",
    "title": "恢复训练！唱一会",
    "url": "https://www.acfun.cn/v/ac49039881"
-  },
-  {
-   "date": "2026-10-16",
-   "time": "20:25:06",
-   "dur": "1小时17分",
-   "title": "唱歌",
-   "url": ""
   }
  ],
  "first_date": "2025-07-03",
- "last_date": "2026-11-05",
- "updated": "2026-12-06 01:58",
+ "last_date": "2026-12-08",
+ "updated": "2026-12-08 22:11",
  "media": {
   "avatar": "assets/avatar.png",
   "bg": "assets/bg.png",
