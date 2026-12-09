@@ -30,13 +30,13 @@
   {
    "icon": "🎵",
    "label": "歌单歌曲数",
-   "value": 538,
+   "value": 535,
    "unit": "首"
   },
   {
    "icon": "👥",
    "label": "粉丝数",
-   "value": "3136",
+   "value": "3135",
    "unit": ""
   },
   {
@@ -145,7 +145,7 @@
  ],
  "first_date": "2025-07-03",
  "last_date": "2026-12-08",
- "updated": "2026-12-08 22:11",
+ "updated": "2026-12-10 01:11",
  "media": {
   "avatar": "assets/avatar.png",
   "bg": "assets/bg.png",
