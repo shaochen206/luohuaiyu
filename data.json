@@ -30,7 +30,7 @@
   {
    "icon": "🎵",
    "label": "歌单歌曲数",
-   "value": 535,
+   "value": 532,
    "unit": "首"
   },
   {
@@ -145,7 +145,7 @@
  ],
  "first_date": "2025-07-03",
  "last_date": "2026-12-08",
- "updated": "2026-12-10 01:11",
+ "updated": "2026-12-12 02:51",
  "media": {
   "avatar": "assets/avatar.png",
   "bg": "assets/bg.png",
