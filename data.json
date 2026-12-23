@@ -30,13 +30,13 @@
   {
    "icon": "🎵",
    "label": "歌单歌曲数",
-   "value": 532,
+   "value": 529,
    "unit": "首"
   },
   {
    "icon": "👥",
    "label": "粉丝数",
-   "value": "3135",
+   "value": "3134",
    "unit": ""
   },
   {
@@ -145,10 +145,10 @@
  ],
  "first_date": "2025-07-03",
  "last_date": "2026-12-08",
- "updated": "2026-12-12 02:51",
+ "updated": "2026-12-24 01:28",
  "media": {
   "avatar": "assets/avatar.png",
-  "bg": "assets/bg.png",
+  "bg": "",
   "tracks": [
    {
     "name": "【ACSHE全新单曲】女儿心如水——大江东去淘不尽 深情人爱紧随 [48549141]",
